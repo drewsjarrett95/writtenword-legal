@@ -133,7 +133,7 @@
 <header>
     <h1>WrittenWord</h1>
     <div class="subtitle">Privacy Policy</div>
-    <div class="updated">Last updated: October 4, 2026</div>
+    <div class="updated">Last updated: October 31, 2026</div>
 </header>
 <main>
     <section>
@@ -141,13 +141,17 @@
     </section>
     <section>
         <h2>Data Stored on Your Device</h2>
-        <p>All of your study data — including highlights, bookmarks, notes, annotations, your own cross-references, and your own footnotes — is stored locally on your iPad using Apple's SwiftData framework. The app does not require an account and does not collect any personally identifiable information.</p>
+        <p>All of your study data — including highlights, bookmarks, notes, annotations, text boxes, verse tags, your own cross-references, and your own footnotes — is stored locally on your iPad using Apple's SwiftData framework. The app does not require an account and does not collect any personally identifiable information.</p>
         <p>The app also keeps a short list of your recent searches (up to 25) on your device to speed up searching. This search history is stored in your device's standard app preferences — it is never synced to iCloud or sent to anyone — and you can clear it at any time from within the app.</p>
         <p>Your reading position, display preferences (theme, font, sizing, pen settings), and onboarding progress are likewise stored only in your device's app preferences.</p>
     </section>
     <section>
+        <h2>Home Screen Widget</h2>
+        <p>If you add the WrittenWord widget to your Home Screen, the app saves a small file for it in a storage area that only WrittenWord and its widget can read, on the same iPad. The file holds the verses the widget can show — verses you pinned to the widget, and verses from the tags your widgets use — along with your color theme and font, so the widget matches the app. The list of verses you pinned is kept in that same shared area's app preferences. None of this is synced to iCloud or sent to anyone, and the widget itself makes no network connections. Deleting the app deletes it.</p>
+    </section>
+    <section>
         <h2>iCloud Sync</h2>
-        <p>If you are signed in to iCloud on your device, WrittenWord automatically syncs your study data (highlights, bookmarks, notes, annotations, and your own cross-references and footnotes) across your devices using Apple's CloudKit service. This sync uses Apple's private CloudKit database, which means:</p>
+        <p>If you are signed in to iCloud on your device, WrittenWord automatically syncs your study data (highlights, bookmarks, notes, annotations, text boxes, verse tags, and your own cross-references and footnotes) across your devices using Apple's CloudKit service. This sync uses Apple's private CloudKit database, which means:</p>
         <ul>
             <li>Your data is associated with your iCloud account and is only accessible to you.</li>
             <li>Synced data is stored on Apple's iCloud servers and is subject to <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>.</li>
@@ -168,12 +172,12 @@
     <section>
         <h2>Analytics, Advertising, and Tracking</h2>
         <p>WrittenWord contains no analytics, advertising, crash reporting, or tracking of any kind. The app does not collect usage data or behavioral information. The only thing it can ever send automatically is the annotation diagnostics record described below, and only if you turn that on.</p>
-        <p>The app's privacy manifest (<code>PrivacyInfo.xcprivacy</code>) declares no tracking and no tracking domains. It declares one collected data type, Other Diagnostic Data, not linked to you and not used for tracking, for the optional automatic sharing described below. It declares two required-reason API categories: app preferences (<code>UserDefaults</code>) for storing your settings, and file timestamps for managing local backups.</p>
+        <p>The app's privacy manifest (<code>PrivacyInfo.xcprivacy</code>) declares no tracking and no tracking domains. It declares one collected data type, Other Diagnostic Data, not linked to you and not used for tracking, for the optional automatic sharing described below. It declares two required-reason API categories: app preferences (<code>UserDefaults</code>) for storing your settings and for the preferences shared with the Home Screen widget, and file timestamps for managing local backups.</p>
     </section>
     <section>
         <h2>Annotation Diagnostics</h2>
         <p>Some readers have found that their handwritten annotations appear in a different position than where they drew them. To help us find the cause, the app keeps a short record on your iPad of any time a chapter's handwriting changes position, found under Settings → Help → Annotation Diagnostics.</p>
-        <p>This record contains only the chapter reference, measurements in points of how far things moved or were positioned on the page, the zoom level, the number of pen strokes, and the moment it happened. When a movement wasn't caused by your own editing, the record also keeps a short timeline of what the app was doing in the 30 seconds before — for example the app opening or moving to the background, the page size changing, scrolling, the pencil touching down and lifting, undo and redo, and iCloud sync activity — as event types, measurements, and times. It never contains the words in your notes, your handwriting itself, or anything identifying you or your iPad.</p>
+        <p>This record contains only the chapter reference, measurements in points of how far things moved or were positioned on the page, the zoom level, the number of pen strokes, and the moment it happened. When a movement wasn't caused by your own editing, the record also keeps a short timeline of what the app was doing in the 30 seconds before — for example the app opening or moving to the background, the page size changing, scrolling, the pencil touching down and lifting, undo and redo, iCloud sync activity, and where the handwriting layer sat on the page around those moments — as event types, measurements, and times. It never contains the words in your notes, your handwriting itself, or anything identifying you or your iPad.</p>
         <p>It is kept in your device's standard app preferences, alongside your other settings. By default it stays on your device: it is not uploaded, synced, or transmitted, and we cannot see it. It leaves your iPad in only two ways, both your choice:</p>
         <ul>
             <li><strong>Share.</strong> Open that screen, tap Share, and choose where to send it — for example, emailing it to support.</li>
@@ -191,7 +195,7 @@
     </section>
     <section>
         <h2>Deleting Your Data</h2>
-        <p>Deleting the app from your iPad removes all locally stored study data and backups. To remove synced data from iCloud, delete the app's data from your iCloud account in your device's Settings under your Apple Account → iCloud.</p>
+        <p>Deleting the app from your iPad removes all locally stored study data and backups, along with the widget's file. To remove synced data from iCloud, delete the app's data from your iCloud account in your device's Settings under your Apple Account → iCloud.</p>
     </section>
     <section>
         <h2>Changes</h2>
