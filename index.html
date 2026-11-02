@@ -133,7 +133,7 @@
 <header>
     <h1>WrittenWord</h1>
     <div class="subtitle">Privacy Policy</div>
-    <div class="updated">Last updated: October 31, 2026</div>
+    <div class="updated">Last updated: November 2, 2026</div>
 </header>
 <main>
     <section>
@@ -172,7 +172,7 @@
     <section>
         <h2>Analytics, Advertising, and Tracking</h2>
         <p>WrittenWord contains no analytics, advertising, crash reporting, or tracking of any kind. The app does not collect usage data or behavioral information. The only thing it can ever send automatically is the annotation diagnostics record described below, and only if you turn that on.</p>
-        <p>The app's privacy manifest (<code>PrivacyInfo.xcprivacy</code>) declares no tracking and no tracking domains. It declares one collected data type, Other Diagnostic Data, not linked to you and not used for tracking, for the optional automatic sharing described below. It declares two required-reason API categories: app preferences (<code>UserDefaults</code>) for storing your settings and for the preferences shared with the Home Screen widget, and file timestamps for managing local backups.</p>
+        <p>The app's privacy manifest (<code>PrivacyInfo.xcprivacy</code>) declares no tracking and no tracking domains. It declares one collected data type, Other Diagnostic Data, linked to you (through the anonymous iCloud identifier described below) and not used for tracking, for the optional automatic sharing described below. It declares two required-reason API categories: app preferences (<code>UserDefaults</code>) for storing your settings and for the preferences shared with the Home Screen widget, and file timestamps for managing local backups.</p>
     </section>
     <section>
         <h2>Annotation Diagnostics</h2>
@@ -181,7 +181,7 @@
         <p>It is kept in your device's standard app preferences, alongside your other settings. By default it stays on your device: it is not uploaded, synced, or transmitted, and we cannot see it. It leaves your iPad in only two ways, both your choice:</p>
         <ul>
             <li><strong>Share.</strong> Open that screen, tap Share, and choose where to send it — for example, emailing it to support.</li>
-            <li><strong>Share Automatically.</strong> If you turn this on — in that screen, or when the app offers it after your notes have moved unexpectedly — the record is sent to WrittenWord's developers through Apple's CloudKit public database whenever it contains a movement you didn't make yourself. Each report contains the record described above plus the app version, the iPadOS version, the iPad model (for example “iPad14,5”), and a random identifier created by the app so that reports from the same iPad can be read together. That identifier is not linked to you, your Apple Account, or your iPad's hardware identifiers. Reports require iCloud sign-in to send, are stored on Apple's servers, are readable only by WrittenWord's developers, and are used only to find and fix this problem. You can turn automatic sharing off at any time in the same screen; nothing more is sent after that.</li>
+            <li><strong>Share Automatically.</strong> If you turn this on — in that screen, or when the app offers it after your notes have moved unexpectedly — the record is sent to WrittenWord's developers through Apple's CloudKit public database whenever it contains a movement you didn't make yourself. Each report contains the record described above (and, if saving your changes ever fails while this is on, a line naming which part of the app was saving and the system’s error code, never what you were saving) plus the app version, the iPadOS version, the iPad model (for example “iPad14,5”), and a random identifier created by the app so that reports from the same iPad can be read together. That identifier is not linked to your Apple Account or your iPad's hardware identifiers. Apple's CloudKit also attaches its own identifier for your iCloud account to every report. It is specific to WrittenWord and doesn't reveal your name, email or Apple Account, but it is the same on every report you send, which is why these reports count as linked to you; it is also what lets us find and delete your reports if you ask. Reports require iCloud sign-in to send, are stored on Apple's servers, are readable only by WrittenWord's developers, and are used only to find and fix this problem and problems saving your study data. You can turn automatic sharing off at any time in the same screen; nothing more is sent after that.</li>
         </ul>
         <p>Deleting the app deletes the on-device record with it. To ask us to delete reports already sent, email us with your request.</p>
     </section>

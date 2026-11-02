@@ -11,7 +11,7 @@ These pages are static HTML served via **GitHub Pages** and are the URLs referen
 | Privacy Policy | `index.html` | https://andrewmbales.github.io/writtenword-legal/ |
 | Support | `support.html` | https://andrewmbales.github.io/writtenword-legal/support.html |
 
-The privacy policy was last updated **October 31, 2026**, for WrittenWord 1.3.2 (text boxes, verse tags and the Home Screen widget).
+The privacy policy was last updated **November 2, 2026**: automatic diagnostics reports are described as linked to the reader (CloudKit attaches an anonymous iCloud identifier to each), and may note failed saves.
 
 ## Updating
 
